@@ -1,0 +1,2736 @@
+2026-02-20 09:16:40,936 - ERROR - Failed to start WhatsApp Web: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2026-02-20 09:16:40,937 - ERROR - Failed to send to 254739285561 - Driver not started
+2026-02-20 09:16:51,964 - ERROR - Failed to send to 254739285561 - Driver not started
+2026-02-20 09:17:04,472 - ERROR - Failed to send to 254739285561 - Driver not started
+2026-02-20 09:17:14,728 - ERROR - Failed to send to 254739285561 - Driver not started
+2026-02-20 09:17:29,895 - ERROR - Failed to send to 254739285561 - Driver not started
+2026-02-20 09:17:49,713 - ERROR - Failed to send to 254739285561 - Driver not started
+2026-02-20 09:18:05,564 - ERROR - Failed to send to 254739285561 - Driver not started
+2026-02-20 09:18:17,641 - ERROR - Failed to send to 254739285561 - Driver not started
+2026-02-20 09:18:27,357 - ERROR - Failed to send to 254739285561 - Driver not started
+2026-02-20 09:18:46,607 - ERROR - Failed to send to 254739285561 - Driver not started
+2026-02-20 09:34:23,887 - ERROR - Failed to send to 254739285561 - Message: element click intercepted: Element <div aria-autocomplete="list" aria-label="Search input textbox" aria-owns="emoji-suggestion" class="x1hx0egp x6ikm8r x1odjw0f x6prxxf x1k6rcq7 x1whj5v" contenteditable="true" role="textbox" spellcheck="true" tabindex="3" aria-placeholder="Search or start a new chat" data-tab="3" style="min-height: 1.47em; user-select: text; white-space: pre-wrap; word-break: break-word;" data-lexical-editor="true">...</div> is not clickable at point (317, 83). Other element would receive the click: <div class="x9f619 x78zum5 xdt5ytf x6s0dn4 xl56j7k xh8yej3 xpb48g7 x1jn0hjm x1us19tq" role="dialog">...</div>
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff698874455
+	0x7ff6988744b0
+	0x7ff69860d49d
+	0x7ff698670845
+	0x7ff69866df5a
+	0x7ff69866ade5
+	0x7ff698669c97
+	0x7ff69865b1c6
+	0x7ff6986917ca
+	0x7ff69865aa46
+	0x7ff6986b5728
+	0x7ff698658e38
+	0x7ff698659d23
+	0x7ff698b43b60
+	0x7ff698b3e3e8
+	0x7ff698b5e75a
+	0x7ff698890805
+	0x7ff6988997ac
+	0x7ff69887d7b4
+	0x7ff69887d966
+	0x7ff698863477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 09:34:51,259 - ERROR - Failed to send to 254739285561 - Message: element click intercepted: Element <div aria-autocomplete="list" aria-label="Search input textbox" aria-owns="emoji-suggestion" class="x1hx0egp x6ikm8r x1odjw0f x6prxxf x1k6rcq7 x1whj5v" contenteditable="true" role="textbox" spellcheck="true" tabindex="3" aria-placeholder="Search or start a new chat" data-tab="3" style="min-height: 1.47em; user-select: text; white-space: pre-wrap; word-break: break-word;" data-lexical-editor="true">...</div> is not clickable at point (317, 83). Other element would receive the click: <div class="x9f619 x78zum5 xdt5ytf x6s0dn4 xl56j7k xh8yej3 xpb48g7 x1jn0hjm x1us19tq" role="dialog">...</div>
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff698874455
+	0x7ff6988744b0
+	0x7ff69860d49d
+	0x7ff698670845
+	0x7ff69866df5a
+	0x7ff69866ade5
+	0x7ff698669c97
+	0x7ff69865b1c6
+	0x7ff6986917ca
+	0x7ff69865aa46
+	0x7ff6986b5728
+	0x7ff698658e38
+	0x7ff698659d23
+	0x7ff698b43b60
+	0x7ff698b3e3e8
+	0x7ff698b5e75a
+	0x7ff698890805
+	0x7ff6988997ac
+	0x7ff69887d7b4
+	0x7ff69887d966
+	0x7ff698863477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 09:35:30,348 - INFO - Message sent to 254739285561 via button click
+2026-02-20 09:36:07,653 - ERROR - Failed to send to 254739285561 - Message: element click intercepted: Element <div aria-autocomplete="list" aria-label="Search input textbox" aria-owns="emoji-suggestion" class="x1hx0egp x6ikm8r x1odjw0f x6prxxf x1k6rcq7 x1whj5v" contenteditable="true" role="textbox" spellcheck="true" tabindex="3" aria-placeholder="Search or start a new chat" data-tab="3" style="min-height: 1.47em; user-select: text; white-space: pre-wrap; word-break: break-word;" data-lexical-editor="true">...</div> is not clickable at point (317, 83). Other element would receive the click: <div class="x9f619 x78zum5 xdt5ytf x6s0dn4 xl56j7k xh8yej3 xpb48g7 x1jn0hjm x1us19tq" role="dialog">...</div>
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff698874455
+	0x7ff6988744b0
+	0x7ff69860d49d
+	0x7ff698670845
+	0x7ff69866df5a
+	0x7ff69866ade5
+	0x7ff698669c97
+	0x7ff69865b1c6
+	0x7ff6986917ca
+	0x7ff69865aa46
+	0x7ff6986b5728
+	0x7ff698658e38
+	0x7ff698659d23
+	0x7ff698b43b60
+	0x7ff698b3e3e8
+	0x7ff698b5e75a
+	0x7ff698890805
+	0x7ff6988997ac
+	0x7ff69887d7b4
+	0x7ff69887d966
+	0x7ff698863477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 09:36:43,456 - INFO - Message sent to 254739285561 via button click
+2026-02-20 09:37:24,789 - INFO - Message sent to 254739285561 via button click
+2026-02-20 09:38:09,488 - INFO - Message sent to 254739285561 via button click
+2026-02-20 09:38:42,018 - ERROR - Failed to send to 254739285561 - Message: element click intercepted: Element <div aria-autocomplete="list" aria-label="Search input textbox" aria-owns="emoji-suggestion" class="x1hx0egp x6ikm8r x1odjw0f x6prxxf x1k6rcq7 x1whj5v" contenteditable="true" role="textbox" spellcheck="true" tabindex="3" aria-placeholder="Search or start a new chat" data-tab="3" style="min-height: 1.47em; user-select: text; white-space: pre-wrap; word-break: break-word;" data-lexical-editor="true">...</div> is not clickable at point (317, 83). Other element would receive the click: <div class="x9f619 x78zum5 xdt5ytf x6s0dn4 xl56j7k xh8yej3 xpb48g7 x1jn0hjm x1us19tq" role="dialog">...</div>
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff698874455
+	0x7ff6988744b0
+	0x7ff69860d49d
+	0x7ff698670845
+	0x7ff69866df5a
+	0x7ff69866ade5
+	0x7ff698669c97
+	0x7ff69865b1c6
+	0x7ff6986917ca
+	0x7ff69865aa46
+	0x7ff6986b5728
+	0x7ff698658e38
+	0x7ff698659d23
+	0x7ff698b43b60
+	0x7ff698b3e3e8
+	0x7ff698b5e75a
+	0x7ff698890805
+	0x7ff6988997ac
+	0x7ff69887d7b4
+	0x7ff69887d966
+	0x7ff698863477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 09:39:05,336 - INFO - Message sent to 254739285561 via button click
+2026-02-20 09:39:40,416 - INFO - Message sent to 254739285561 via button click
+2026-02-20 10:20:34,286 - ERROR - Failed to send to 254739285561 - ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-02-20 10:20:51,839 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:20:55,894 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:20:59,954 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:21:04,007 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=60137): Max retries exceeded with url: /session/986943d8b37f0c32ec11fde4966e3f4e/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 10:21:17,501 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:21:21,560 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:21:25,618 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:21:29,676 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=60137): Max retries exceeded with url: /session/986943d8b37f0c32ec11fde4966e3f4e/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 10:21:42,398 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:21:46,466 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:21:50,517 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:21:54,568 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=60137): Max retries exceeded with url: /session/986943d8b37f0c32ec11fde4966e3f4e/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 10:22:15,025 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:22:19,087 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:22:23,155 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:22:27,216 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=60137): Max retries exceeded with url: /session/986943d8b37f0c32ec11fde4966e3f4e/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 10:22:41,440 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:22:45,506 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:22:49,554 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:22:53,605 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=60137): Max retries exceeded with url: /session/986943d8b37f0c32ec11fde4966e3f4e/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 10:23:12,342 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:23:16,386 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:23:20,436 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:23:24,494 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=60137): Max retries exceeded with url: /session/986943d8b37f0c32ec11fde4966e3f4e/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 10:23:40,753 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:23:44,791 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:23:48,853 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:23:52,897 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=60137): Max retries exceeded with url: /session/986943d8b37f0c32ec11fde4966e3f4e/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 10:24:15,236 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:24:19,319 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:24:23,350 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:24:27,424 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=60137): Max retries exceeded with url: /session/986943d8b37f0c32ec11fde4966e3f4e/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 10:24:49,031 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:24:53,083 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:24:57,134 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e/url
+2026-02-20 10:25:01,179 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=60137): Max retries exceeded with url: /session/986943d8b37f0c32ec11fde4966e3f4e/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 10:25:16,478 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e
+2026-02-20 10:25:20,558 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e
+2026-02-20 10:25:24,622 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60137): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/986943d8b37f0c32ec11fde4966e3f4e
+2026-02-20 10:38:54,563 - ERROR - Failed to send to 254739285561 - ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-02-20 10:58:21,665 - ERROR - Failed to send to 254739285561 - Message: element click intercepted: Element <div aria-autocomplete="list" aria-label="Search input textbox" aria-owns="emoji-suggestion" class="x1hx0egp x6ikm8r x1odjw0f x6prxxf x1k6rcq7 x1whj5v" contenteditable="true" role="textbox" spellcheck="true" tabindex="3" aria-placeholder="Search or start a new chat" data-tab="3" style="min-height: 1.47em; user-select: text; white-space: pre-wrap; word-break: break-word;" data-lexical-editor="true">...</div> is not clickable at point (317, 83). Other element would receive the click: <div class="x9f619 x78zum5 xdt5ytf x6s0dn4 xl56j7k xh8yej3 xpb48g7 x1jn0hjm x1us19tq" role="dialog">...</div>
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7d7ef4455
+	0x7ff7d7ef44b0
+	0x7ff7d7c8d49d
+	0x7ff7d7cf0845
+	0x7ff7d7cedf5a
+	0x7ff7d7ceade5
+	0x7ff7d7ce9c97
+	0x7ff7d7cdb1c6
+	0x7ff7d7d117ca
+	0x7ff7d7cdaa46
+	0x7ff7d7d35728
+	0x7ff7d7cd8e38
+	0x7ff7d7cd9d23
+	0x7ff7d81c3b60
+	0x7ff7d81be3e8
+	0x7ff7d81de75a
+	0x7ff7d7f10805
+	0x7ff7d7f197ac
+	0x7ff7d7efd7b4
+	0x7ff7d7efd966
+	0x7ff7d7ee3477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 10:58:56,873 - ERROR - Failed to send to 254739285561 - Message: element click intercepted: Element <div aria-autocomplete="list" aria-label="Search input textbox" aria-owns="emoji-suggestion" class="x1hx0egp x6ikm8r x1odjw0f x6prxxf x1k6rcq7 x1whj5v" contenteditable="true" role="textbox" spellcheck="true" tabindex="3" aria-placeholder="Search or start a new chat" data-tab="3" style="min-height: 1.47em; user-select: text; white-space: pre-wrap; word-break: break-word;" data-lexical-editor="true">...</div> is not clickable at point (317, 83). Other element would receive the click: <div class="x9f619 x78zum5 xdt5ytf x6s0dn4 xl56j7k xh8yej3 xpb48g7 x1jn0hjm x1us19tq" role="dialog">...</div>
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7d7ef4455
+	0x7ff7d7ef44b0
+	0x7ff7d7c8d49d
+	0x7ff7d7cf0845
+	0x7ff7d7cedf5a
+	0x7ff7d7ceade5
+	0x7ff7d7ce9c97
+	0x7ff7d7cdb1c6
+	0x7ff7d7d117ca
+	0x7ff7d7cdaa46
+	0x7ff7d7d35728
+	0x7ff7d7cd8e38
+	0x7ff7d7cd9d23
+	0x7ff7d81c3b60
+	0x7ff7d81be3e8
+	0x7ff7d81de75a
+	0x7ff7d7f10805
+	0x7ff7d7f197ac
+	0x7ff7d7efd7b4
+	0x7ff7d7efd966
+	0x7ff7d7ee3477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 10:59:30,415 - INFO - Message sent to 254739285561 via button click
+2026-02-20 11:00:03,755 - INFO - Message sent to 254739285561 via button click
+2026-02-20 11:00:43,964 - INFO - Message sent to 254739285561 via button click
+2026-02-20 11:01:18,540 - INFO - Message sent to 254739285561 via button click
+2026-02-20 11:01:51,134 - INFO - Message sent to 254739285561 via button click
+2026-02-20 11:02:27,079 - INFO - Message sent to 254739285561 via button click
+2026-02-20 11:03:00,320 - INFO - Message sent to 254739285561 via button click
+2026-02-20 11:03:33,054 - INFO - Message sent to 254739285561 via button click
+2026-02-20 11:34:47,155 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62868): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/927dd039044e28528c164dc7c3d44768/element
+2026-02-20 11:34:51,750 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62868): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/927dd039044e28528c164dc7c3d44768/element
+2026-02-20 11:34:56,266 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62868): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/927dd039044e28528c164dc7c3d44768/element
+2026-02-20 11:35:07,230 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62868): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/927dd039044e28528c164dc7c3d44768/element
+2026-02-20 11:35:11,306 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62868): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/927dd039044e28528c164dc7c3d44768/element
+2026-02-20 11:35:15,421 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62868): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/927dd039044e28528c164dc7c3d44768/element
+2026-02-20 11:35:25,620 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62868): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/927dd039044e28528c164dc7c3d44768/element
+2026-02-20 11:35:29,716 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62868): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/927dd039044e28528c164dc7c3d44768/element
+2026-02-20 11:35:33,820 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62868): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/927dd039044e28528c164dc7c3d44768/element
+2026-02-20 11:35:44,405 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62868): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/927dd039044e28528c164dc7c3d44768/actions
+2026-02-20 11:53:58,104 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff686524455
+	0x7ff6865244b0
+	0x7ff6862bd49d
+	0x7ff6862c5411
+	0x7ff6862c8534
+	0x7ff6862c85ff
+	0x7ff68631a5c0
+	0x7ff68630b12f
+	0x7ff6863417ca
+	0x7ff68630aa46
+	0x7ff686365728
+	0x7ff686308e38
+	0x7ff686309d23
+	0x7ff6867f3b60
+	0x7ff6867ee3e8
+	0x7ff68680e75a
+	0x7ff686540805
+	0x7ff6865497ac
+	0x7ff68652d7b4
+	0x7ff68652d966
+	0x7ff686513477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 11:54:19,176 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 11:55:00,761 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff686524455
+	0x7ff6865244b0
+	0x7ff6862bd49d
+	0x7ff6862c5411
+	0x7ff6862c8534
+	0x7ff6862c85ff
+	0x7ff68631a5c0
+	0x7ff68630b12f
+	0x7ff6863417ca
+	0x7ff68630aa46
+	0x7ff686365728
+	0x7ff686308e38
+	0x7ff686309d23
+	0x7ff6867f3b60
+	0x7ff6867ee3e8
+	0x7ff68680e75a
+	0x7ff686540805
+	0x7ff6865497ac
+	0x7ff68652d7b4
+	0x7ff68652d966
+	0x7ff686513477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 11:55:20,325 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 11:55:54,556 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff686524455
+	0x7ff6865244b0
+	0x7ff6862bd49d
+	0x7ff6862c5411
+	0x7ff6862c8534
+	0x7ff6862c85ff
+	0x7ff686317a7e
+	0x7ff68631860c
+	0x7ff68630b0ac
+	0x7ff68630aa46
+	0x7ff686365728
+	0x7ff686308e38
+	0x7ff686309d23
+	0x7ff6867f3b60
+	0x7ff6867ee3e8
+	0x7ff68680e75a
+	0x7ff686540805
+	0x7ff6865497ac
+	0x7ff68652d7b4
+	0x7ff68652d966
+	0x7ff686513477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 11:56:12,108 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 11:56:45,421 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff686524455
+	0x7ff6865244b0
+	0x7ff6862bd49d
+	0x7ff6862c5411
+	0x7ff6862c8534
+	0x7ff6862c85ff
+	0x7ff686317a7e
+	0x7ff68631860c
+	0x7ff68630b0ac
+	0x7ff68630aa46
+	0x7ff686365728
+	0x7ff686308e38
+	0x7ff686309d23
+	0x7ff6867f3b60
+	0x7ff6867ee3e8
+	0x7ff68680e75a
+	0x7ff686540805
+	0x7ff6865497ac
+	0x7ff68652d7b4
+	0x7ff68652d966
+	0x7ff686513477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 11:57:04,485 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 11:57:40,308 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff686524455
+	0x7ff6865244b0
+	0x7ff6862bd49d
+	0x7ff6862c5411
+	0x7ff6862c8534
+	0x7ff6862c85ff
+	0x7ff686317a7e
+	0x7ff68631860c
+	0x7ff68630b0ac
+	0x7ff68630aa46
+	0x7ff686365728
+	0x7ff686308e38
+	0x7ff686309d23
+	0x7ff6867f3b60
+	0x7ff6867ee3e8
+	0x7ff68680e75a
+	0x7ff686540805
+	0x7ff6865497ac
+	0x7ff68652d7b4
+	0x7ff68652d966
+	0x7ff686513477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 11:57:59,186 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 11:58:28,499 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff686524455
+	0x7ff6865244b0
+	0x7ff6862bd49d
+	0x7ff6862c5411
+	0x7ff6862c8534
+	0x7ff6862c85ff
+	0x7ff686317a7e
+	0x7ff68631860c
+	0x7ff68630b0ac
+	0x7ff68630aa46
+	0x7ff686365728
+	0x7ff686308e38
+	0x7ff686309d23
+	0x7ff6867f3b60
+	0x7ff6867ee3e8
+	0x7ff68680e75a
+	0x7ff686540805
+	0x7ff6865497ac
+	0x7ff68652d7b4
+	0x7ff68652d966
+	0x7ff686513477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 11:58:48,142 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 11:59:30,713 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff686524455
+	0x7ff6865244b0
+	0x7ff6862bd49d
+	0x7ff6862c5411
+	0x7ff6862c8534
+	0x7ff6862c85ff
+	0x7ff686317a7e
+	0x7ff68631860c
+	0x7ff68630b0ac
+	0x7ff68630aa46
+	0x7ff686365728
+	0x7ff686308e38
+	0x7ff686309d23
+	0x7ff6867f3b60
+	0x7ff6867ee3e8
+	0x7ff68680e75a
+	0x7ff686540805
+	0x7ff6865497ac
+	0x7ff68652d7b4
+	0x7ff68652d966
+	0x7ff686513477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 11:59:48,786 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:00:24,951 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff686524455
+	0x7ff6865244b0
+	0x7ff6862bd49d
+	0x7ff6862c5411
+	0x7ff6862c8534
+	0x7ff6862c85ff
+	0x7ff68631a5c0
+	0x7ff68630b12f
+	0x7ff6863417ca
+	0x7ff68630aa46
+	0x7ff686365728
+	0x7ff686308e38
+	0x7ff686309d23
+	0x7ff6867f3b60
+	0x7ff6867ee3e8
+	0x7ff68680e75a
+	0x7ff686540805
+	0x7ff6865497ac
+	0x7ff68652d7b4
+	0x7ff68652d966
+	0x7ff686513477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:00:42,134 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:01:28,362 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff686524455
+	0x7ff6865244b0
+	0x7ff6862bd49d
+	0x7ff6862c5411
+	0x7ff6862c8534
+	0x7ff6862c85ff
+	0x7ff68631a5c0
+	0x7ff686319540
+	0x7ff68630b1c6
+	0x7ff6863417ca
+	0x7ff68630aa46
+	0x7ff686365728
+	0x7ff686308e38
+	0x7ff686309d23
+	0x7ff6867f3b60
+	0x7ff6867ee3e8
+	0x7ff68680e75a
+	0x7ff686540805
+	0x7ff6865497ac
+	0x7ff68652d7b4
+	0x7ff68652d966
+	0x7ff686513477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:01:47,453 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:02:25,515 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff686524455
+	0x7ff6865244b0
+	0x7ff6862bd49d
+	0x7ff6862c5411
+	0x7ff6862c8534
+	0x7ff6862c85ff
+	0x7ff68631a5c0
+	0x7ff68630b12f
+	0x7ff6863417ca
+	0x7ff68630aa46
+	0x7ff686365728
+	0x7ff686308e38
+	0x7ff686309d23
+	0x7ff6867f3b60
+	0x7ff6867ee3e8
+	0x7ff68680e75a
+	0x7ff686540805
+	0x7ff6865497ac
+	0x7ff68652d7b4
+	0x7ff68652d966
+	0x7ff686513477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:02:45,064 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:26:33,526 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff670b44455
+	0x7ff670b444b0
+	0x7ff6708dd49d
+	0x7ff6708e5411
+	0x7ff6708e8534
+	0x7ff6708e85ff
+	0x7ff670937a7e
+	0x7ff67093860c
+	0x7ff67092b0ac
+	0x7ff67092aa46
+	0x7ff670985728
+	0x7ff670928e38
+	0x7ff670929d23
+	0x7ff670e13b60
+	0x7ff670e0e3e8
+	0x7ff670e2e75a
+	0x7ff670b60805
+	0x7ff670b697ac
+	0x7ff670b4d7b4
+	0x7ff670b4d966
+	0x7ff670b33477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:26:53,897 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:27:38,006 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff670b44455
+	0x7ff670b444b0
+	0x7ff6708dd49d
+	0x7ff6708e5411
+	0x7ff6708e8534
+	0x7ff6708e85ff
+	0x7ff670937a7e
+	0x7ff67093860c
+	0x7ff67092b0ac
+	0x7ff67092aa46
+	0x7ff670985728
+	0x7ff670928e38
+	0x7ff670929d23
+	0x7ff670e13b60
+	0x7ff670e0e3e8
+	0x7ff670e2e75a
+	0x7ff670b60805
+	0x7ff670b697ac
+	0x7ff670b4d7b4
+	0x7ff670b4d966
+	0x7ff670b33477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:27:55,969 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:28:29,085 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff670b44455
+	0x7ff670b444b0
+	0x7ff6708dd49d
+	0x7ff6708e5411
+	0x7ff6708e8534
+	0x7ff6708e85ff
+	0x7ff67093a5c0
+	0x7ff67092b12f
+	0x7ff6709617ca
+	0x7ff67092aa46
+	0x7ff670985728
+	0x7ff670928e38
+	0x7ff670929d23
+	0x7ff670e13b60
+	0x7ff670e0e3e8
+	0x7ff670e2e75a
+	0x7ff670b60805
+	0x7ff670b697ac
+	0x7ff670b4d7b4
+	0x7ff670b4d966
+	0x7ff670b33477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:28:48,511 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:29:26,073 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff670b44455
+	0x7ff670b444b0
+	0x7ff6708dd49d
+	0x7ff6708e5411
+	0x7ff6708e8534
+	0x7ff6708e85ff
+	0x7ff670937a7e
+	0x7ff67093860c
+	0x7ff67092b0ac
+	0x7ff67092aa46
+	0x7ff670985728
+	0x7ff670928e38
+	0x7ff670929d23
+	0x7ff670e13b60
+	0x7ff670e0e3e8
+	0x7ff670e2e75a
+	0x7ff670b60805
+	0x7ff670b697ac
+	0x7ff670b4d7b4
+	0x7ff670b4d966
+	0x7ff670b33477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:29:44,533 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:30:21,321 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff670b44455
+	0x7ff670b444b0
+	0x7ff6708dd49d
+	0x7ff6708e5411
+	0x7ff6708e8534
+	0x7ff6708e85ff
+	0x7ff670937a7e
+	0x7ff67093860c
+	0x7ff67092b0ac
+	0x7ff67092aa46
+	0x7ff670985728
+	0x7ff670928e38
+	0x7ff670929d23
+	0x7ff670e13b60
+	0x7ff670e0e3e8
+	0x7ff670e2e75a
+	0x7ff670b60805
+	0x7ff670b697ac
+	0x7ff670b4d7b4
+	0x7ff670b4d966
+	0x7ff670b33477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:30:40,691 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:31:16,074 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff670b44455
+	0x7ff670b444b0
+	0x7ff6708dd49d
+	0x7ff6708e5411
+	0x7ff6708e8534
+	0x7ff6708e85ff
+	0x7ff67093a974
+	0x7ff670939a30
+	0x7ff67092b1c6
+	0x7ff6709617ca
+	0x7ff67092aa46
+	0x7ff670985728
+	0x7ff670928e38
+	0x7ff670929d23
+	0x7ff670e13b60
+	0x7ff670e0e3e8
+	0x7ff670e2e75a
+	0x7ff670b60805
+	0x7ff670b697ac
+	0x7ff670b4d7b4
+	0x7ff670b4d966
+	0x7ff670b33477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:31:34,522 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:32:09,436 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff670b44455
+	0x7ff670b444b0
+	0x7ff6708dd49d
+	0x7ff6708e5411
+	0x7ff6708e8534
+	0x7ff6708e85ff
+	0x7ff670937a7e
+	0x7ff67093860c
+	0x7ff67092b0ac
+	0x7ff67092aa46
+	0x7ff670985728
+	0x7ff670928e38
+	0x7ff670929d23
+	0x7ff670e13b60
+	0x7ff670e0e3e8
+	0x7ff670e2e75a
+	0x7ff670b60805
+	0x7ff670b697ac
+	0x7ff670b4d7b4
+	0x7ff670b4d966
+	0x7ff670b33477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:32:28,072 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:33:02,998 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff670b44455
+	0x7ff670b444b0
+	0x7ff6708dd49d
+	0x7ff6708e5411
+	0x7ff6708e8534
+	0x7ff6708e85ff
+	0x7ff67093a5c0
+	0x7ff67092b12f
+	0x7ff6709617ca
+	0x7ff67092aa46
+	0x7ff670985728
+	0x7ff670928e38
+	0x7ff670929d23
+	0x7ff670e13b60
+	0x7ff670e0e3e8
+	0x7ff670e2e75a
+	0x7ff670b60805
+	0x7ff670b697ac
+	0x7ff670b4d7b4
+	0x7ff670b4d966
+	0x7ff670b33477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:33:21,509 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:33:52,802 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff670b44455
+	0x7ff670b444b0
+	0x7ff6708dd49d
+	0x7ff6708e5411
+	0x7ff6708e8534
+	0x7ff6708e85ff
+	0x7ff670937a7e
+	0x7ff67093860c
+	0x7ff67092b0ac
+	0x7ff67092aa46
+	0x7ff670985728
+	0x7ff670928e38
+	0x7ff670929d23
+	0x7ff670e13b60
+	0x7ff670e0e3e8
+	0x7ff670e2e75a
+	0x7ff670b60805
+	0x7ff670b697ac
+	0x7ff670b4d7b4
+	0x7ff670b4d966
+	0x7ff670b33477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:34:10,908 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 12:34:51,921 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff670b44455
+	0x7ff670b444b0
+	0x7ff6708dd49d
+	0x7ff6708e5411
+	0x7ff6708e8534
+	0x7ff6708e85ff
+	0x7ff670937a7e
+	0x7ff67093860c
+	0x7ff67092b0ac
+	0x7ff67092aa46
+	0x7ff670985728
+	0x7ff670928e38
+	0x7ff670929d23
+	0x7ff670e13b60
+	0x7ff670e0e3e8
+	0x7ff670e2e75a
+	0x7ff670b60805
+	0x7ff670b697ac
+	0x7ff670b4d7b4
+	0x7ff670b4d966
+	0x7ff670b33477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 12:35:10,194 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 13:59:59,758 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 14:01:03,457 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 14:01:38,216 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6e3b54455
+	0x7ff6e3b544b0
+	0x7ff6e38ed49d
+	0x7ff6e38f5411
+	0x7ff6e38f8534
+	0x7ff6e38f85ff
+	0x7ff6e3947a7e
+	0x7ff6e394860c
+	0x7ff6e393b0ac
+	0x7ff6e393aa46
+	0x7ff6e3995728
+	0x7ff6e3938e38
+	0x7ff6e3939d23
+	0x7ff6e3e23b60
+	0x7ff6e3e1e3e8
+	0x7ff6e3e3e75a
+	0x7ff6e3b70805
+	0x7ff6e3b797ac
+	0x7ff6e3b5d7b4
+	0x7ff6e3b5d966
+	0x7ff6e3b43477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 14:01:55,534 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 14:02:23,346 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6e3b54455
+	0x7ff6e3b544b0
+	0x7ff6e38ed49d
+	0x7ff6e38f5411
+	0x7ff6e38f8534
+	0x7ff6e38f85ff
+	0x7ff6e3947a7e
+	0x7ff6e394860c
+	0x7ff6e393b0ac
+	0x7ff6e393aa46
+	0x7ff6e3995728
+	0x7ff6e3938e38
+	0x7ff6e3939d23
+	0x7ff6e3e23b60
+	0x7ff6e3e1e3e8
+	0x7ff6e3e3e75a
+	0x7ff6e3b70805
+	0x7ff6e3b797ac
+	0x7ff6e3b5d7b4
+	0x7ff6e3b5d966
+	0x7ff6e3b43477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 14:02:41,685 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 14:03:24,688 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6e3b54455
+	0x7ff6e3b544b0
+	0x7ff6e38ed49d
+	0x7ff6e38f5411
+	0x7ff6e38f8534
+	0x7ff6e38f85ff
+	0x7ff6e3947a7e
+	0x7ff6e394860c
+	0x7ff6e393b0ac
+	0x7ff6e393aa46
+	0x7ff6e3995728
+	0x7ff6e3938e38
+	0x7ff6e3939d23
+	0x7ff6e3e23b60
+	0x7ff6e3e1e3e8
+	0x7ff6e3e3e75a
+	0x7ff6e3b70805
+	0x7ff6e3b797ac
+	0x7ff6e3b5d7b4
+	0x7ff6e3b5d966
+	0x7ff6e3b43477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-20 14:03:42,146 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-20 14:04:32,921 - ERROR - Failed to send to 254739285561 - ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-02-20 14:04:49,259 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=57212): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/2b47b3fbff2c51be3905ab0899538ee5/url
+2026-02-20 14:04:53,312 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=57212): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/2b47b3fbff2c51be3905ab0899538ee5/url
+2026-02-20 14:04:57,376 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=57212): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/2b47b3fbff2c51be3905ab0899538ee5/url
+2026-02-20 14:05:01,436 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=57212): Max retries exceeded with url: /session/2b47b3fbff2c51be3905ab0899538ee5/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=57212): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-21 09:59:04,638 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66e864455
+	0x7ff66e8644b0
+	0x7ff66e5fd49d
+	0x7ff66e605411
+	0x7ff66e608534
+	0x7ff66e6085ff
+	0x7ff66e65a5c0
+	0x7ff66e64b12f
+	0x7ff66e6817ca
+	0x7ff66e64aa46
+	0x7ff66e6a5728
+	0x7ff66e648e38
+	0x7ff66e649d23
+	0x7ff66eb33b60
+	0x7ff66eb2e3e8
+	0x7ff66eb4e75a
+	0x7ff66e880805
+	0x7ff66e8897ac
+	0x7ff66e86d7b4
+	0x7ff66e86d966
+	0x7ff66e853477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-21 09:59:31,303 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-21 10:00:18,537 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66e864455
+	0x7ff66e8644b0
+	0x7ff66e5fd49d
+	0x7ff66e605411
+	0x7ff66e608534
+	0x7ff66e6085ff
+	0x7ff66e657a7e
+	0x7ff66e65860c
+	0x7ff66e64b0ac
+	0x7ff66e64aa46
+	0x7ff66e6a5728
+	0x7ff66e648e38
+	0x7ff66e649d23
+	0x7ff66eb33b60
+	0x7ff66eb2e3e8
+	0x7ff66eb4e75a
+	0x7ff66e880805
+	0x7ff66e8897ac
+	0x7ff66e86d7b4
+	0x7ff66e86d966
+	0x7ff66e853477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-21 10:00:39,442 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-21 10:01:12,886 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66e864455
+	0x7ff66e8644b0
+	0x7ff66e5fd49d
+	0x7ff66e605411
+	0x7ff66e608534
+	0x7ff66e6085ff
+	0x7ff66e65a5c0
+	0x7ff66e64b12f
+	0x7ff66e6817ca
+	0x7ff66e64aa46
+	0x7ff66e6a5728
+	0x7ff66e648e38
+	0x7ff66e649d23
+	0x7ff66eb33b60
+	0x7ff66eb2e3e8
+	0x7ff66eb4e75a
+	0x7ff66e880805
+	0x7ff66e8897ac
+	0x7ff66e86d7b4
+	0x7ff66e86d966
+	0x7ff66e853477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-21 10:01:31,821 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-21 10:02:07,669 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66e864455
+	0x7ff66e8644b0
+	0x7ff66e5fd49d
+	0x7ff66e605411
+	0x7ff66e608534
+	0x7ff66e6085ff
+	0x7ff66e65a5c0
+	0x7ff66e659540
+	0x7ff66e64b1c6
+	0x7ff66e6817ca
+	0x7ff66e64aa46
+	0x7ff66e6a5728
+	0x7ff66e648e38
+	0x7ff66e649d23
+	0x7ff66eb33b60
+	0x7ff66eb2e3e8
+	0x7ff66eb4e75a
+	0x7ff66e880805
+	0x7ff66e8897ac
+	0x7ff66e86d7b4
+	0x7ff66e86d966
+	0x7ff66e853477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-21 10:02:26,052 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-21 10:03:00,815 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66e864455
+	0x7ff66e8644b0
+	0x7ff66e5fd49d
+	0x7ff66e605411
+	0x7ff66e608534
+	0x7ff66e6085ff
+	0x7ff66e65a5c0
+	0x7ff66e659540
+	0x7ff66e64b1c6
+	0x7ff66e6817ca
+	0x7ff66e64aa46
+	0x7ff66e6a5728
+	0x7ff66e648e38
+	0x7ff66e649d23
+	0x7ff66eb33b60
+	0x7ff66eb2e3e8
+	0x7ff66eb4e75a
+	0x7ff66e880805
+	0x7ff66e8897ac
+	0x7ff66e86d7b4
+	0x7ff66e86d966
+	0x7ff66e853477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-21 10:03:18,971 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-21 10:03:53,396 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66e864455
+	0x7ff66e8644b0
+	0x7ff66e5fd49d
+	0x7ff66e605411
+	0x7ff66e608534
+	0x7ff66e6085ff
+	0x7ff66e657a7e
+	0x7ff66e65860c
+	0x7ff66e64b0ac
+	0x7ff66e64aa46
+	0x7ff66e6a5728
+	0x7ff66e648e38
+	0x7ff66e649d23
+	0x7ff66eb33b60
+	0x7ff66eb2e3e8
+	0x7ff66eb4e75a
+	0x7ff66e880805
+	0x7ff66e8897ac
+	0x7ff66e86d7b4
+	0x7ff66e86d966
+	0x7ff66e853477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-21 10:04:12,196 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-21 10:05:12,896 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-21 10:05:47,205 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66e864455
+	0x7ff66e8644b0
+	0x7ff66e5fd49d
+	0x7ff66e605411
+	0x7ff66e608534
+	0x7ff66e6085ff
+	0x7ff66e65a5c0
+	0x7ff66e64b12f
+	0x7ff66e6817ca
+	0x7ff66e64aa46
+	0x7ff66e6a5728
+	0x7ff66e648e38
+	0x7ff66e649d23
+	0x7ff66eb33b60
+	0x7ff66eb2e3e8
+	0x7ff66eb4e75a
+	0x7ff66e880805
+	0x7ff66e8897ac
+	0x7ff66e86d7b4
+	0x7ff66e86d966
+	0x7ff66e853477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-21 10:06:10,270 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-21 10:06:59,977 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff66e864455
+	0x7ff66e8644b0
+	0x7ff66e5fd49d
+	0x7ff66e605411
+	0x7ff66e608534
+	0x7ff66e6085ff
+	0x7ff66e65a5c0
+	0x7ff66e64b12f
+	0x7ff66e6817ca
+	0x7ff66e64aa46
+	0x7ff66e6a5728
+	0x7ff66e648e38
+	0x7ff66e649d23
+	0x7ff66eb33b60
+	0x7ff66eb2e3e8
+	0x7ff66eb4e75a
+	0x7ff66e880805
+	0x7ff66e8897ac
+	0x7ff66e86d7b4
+	0x7ff66e86d966
+	0x7ff66e853477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-21 10:07:31,871 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-21 10:09:05,779 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-23 09:18:25,649 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-23 09:19:09,821 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff70cb94455
+	0x7ff70cb944b0
+	0x7ff70c92d49d
+	0x7ff70c935411
+	0x7ff70c938534
+	0x7ff70c9385ff
+	0x7ff70c987a7e
+	0x7ff70c98860c
+	0x7ff70c97b0ac
+	0x7ff70c97aa46
+	0x7ff70c9d5728
+	0x7ff70c978e38
+	0x7ff70c979d23
+	0x7ff70ce63b60
+	0x7ff70ce5e3e8
+	0x7ff70ce7e75a
+	0x7ff70cbb0805
+	0x7ff70cbb97ac
+	0x7ff70cb9d7b4
+	0x7ff70cb9d966
+	0x7ff70cb83477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-23 09:19:41,005 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-23 09:20:56,959 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-23 09:21:44,787 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff70cb94455
+	0x7ff70cb944b0
+	0x7ff70c92d49d
+	0x7ff70c935411
+	0x7ff70c938534
+	0x7ff70c9385ff
+	0x7ff70c98a5c0
+	0x7ff70c97b12f
+	0x7ff70c9b17ca
+	0x7ff70c97aa46
+	0x7ff70c9d5728
+	0x7ff70c978e38
+	0x7ff70c979d23
+	0x7ff70ce63b60
+	0x7ff70ce5e3e8
+	0x7ff70ce7e75a
+	0x7ff70cbb0805
+	0x7ff70cbb97ac
+	0x7ff70cb9d7b4
+	0x7ff70cb9d966
+	0x7ff70cb83477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-23 09:22:13,280 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-23 09:22:55,823 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff70cb94455
+	0x7ff70cb944b0
+	0x7ff70c92d49d
+	0x7ff70c935411
+	0x7ff70c938534
+	0x7ff70c9385ff
+	0x7ff70c987a7e
+	0x7ff70c98860c
+	0x7ff70c97b0ac
+	0x7ff70c97aa46
+	0x7ff70c9d5728
+	0x7ff70c978e38
+	0x7ff70c979d23
+	0x7ff70ce63b60
+	0x7ff70ce5e3e8
+	0x7ff70ce7e75a
+	0x7ff70cbb0805
+	0x7ff70cbb97ac
+	0x7ff70cb9d7b4
+	0x7ff70cb9d966
+	0x7ff70cb83477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-23 09:23:20,499 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-23 09:24:30,709 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-23 09:25:44,191 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-23 09:26:26,996 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff70cb94455
+	0x7ff70cb944b0
+	0x7ff70c92d49d
+	0x7ff70c935411
+	0x7ff70c938534
+	0x7ff70c9385ff
+	0x7ff70c987a7e
+	0x7ff70c98860c
+	0x7ff70c97b0ac
+	0x7ff70c97aa46
+	0x7ff70c9d5728
+	0x7ff70c978e38
+	0x7ff70c979d23
+	0x7ff70ce63b60
+	0x7ff70ce5e3e8
+	0x7ff70ce7e75a
+	0x7ff70cbb0805
+	0x7ff70cbb97ac
+	0x7ff70cb9d7b4
+	0x7ff70cb9d966
+	0x7ff70cb83477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-23 09:26:49,399 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-23 09:27:56,639 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-23 09:28:37,562 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff70cb94455
+	0x7ff70cb944b0
+	0x7ff70c92d49d
+	0x7ff70c935411
+	0x7ff70c938534
+	0x7ff70c9385ff
+	0x7ff70c987a7e
+	0x7ff70c98860c
+	0x7ff70c97b0ac
+	0x7ff70c97aa46
+	0x7ff70c9d5728
+	0x7ff70c978e38
+	0x7ff70c979d23
+	0x7ff70ce63b60
+	0x7ff70ce5e3e8
+	0x7ff70ce7e75a
+	0x7ff70cbb0805
+	0x7ff70cbb97ac
+	0x7ff70cb9d7b4
+	0x7ff70cb9d966
+	0x7ff70cb83477
+	0x7ffcce537374
+	0x7ffccfddcc91
+
+2026-02-23 09:29:02,232 - INFO - Message sent to 254739285561 via ENTER fallback
+2026-02-24 15:13:36,799 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d49d
+	0x7ff7f3c15411
+	0x7ff7f3c18534
+	0x7ff7f3c185ff
+	0x7ff7f3c6a974
+	0x7ff7f3c69a30
+	0x7ff7f3c5b5c3
+	0x7ff7f3c917ca
+	0x7ff7f3c5aa46
+	0x7ff7f3cb5728
+	0x7ff7f3c58e38
+	0x7ff7f3c59d23
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3e7d7b4
+	0x7ff7f3e7d966
+	0x7ff7f3e63477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:13:39,293 - ERROR - Failed to send to 254739285561 - Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d49d
+	0x7ff7f3c15411
+	0x7ff7f3c18534
+	0x7ff7f3c185ff
+	0x7ff7f3c6a974
+	0x7ff7f3c69a30
+	0x7ff7f3c5b5c3
+	0x7ff7f3c917ca
+	0x7ff7f3c5aa46
+	0x7ff7f3cb5728
+	0x7ff7f3c58e38
+	0x7ff7f3c59d23
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3e7d7b4
+	0x7ff7f3e7d966
+	0x7ff7f3e63477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:14:16,619 - INFO - Dialog detected and closed
+2026-02-24 15:14:56,662 - ERROR - Failed to send to 254739285561 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d49d
+	0x7ff7f3c682fe
+	0x7ff7f3c6860c
+	0x7ff7f3cb8b67
+	0x7ff7f3cb5728
+	0x7ff7f3c58e38
+	0x7ff7f3c59d23
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3e7d7b4
+	0x7ff7f3e7d966
+	0x7ff7f3e63477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:15:29,919 - INFO - Dialog detected and closed
+2026-02-24 15:16:10,384 - ERROR - Failed to send to 254739285561 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d49d
+	0x7ff7f3c682fe
+	0x7ff7f3c6860c
+	0x7ff7f3cb8b67
+	0x7ff7f3cb5728
+	0x7ff7f3c58e38
+	0x7ff7f3c59d23
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3e7d7b4
+	0x7ff7f3e7d966
+	0x7ff7f3e63477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:16:43,395 - INFO - Dialog detected and closed
+2026-02-24 15:17:23,653 - ERROR - Failed to send to 254739285561 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d49d
+	0x7ff7f3c682fe
+	0x7ff7f3c6860c
+	0x7ff7f3cb8b67
+	0x7ff7f3cb5728
+	0x7ff7f3c58e38
+	0x7ff7f3c59d23
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3e7d7b4
+	0x7ff7f3e7d966
+	0x7ff7f3e63477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:17:39,667 - ERROR - Failed to send to 254739285561 - Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d49d
+	0x7ff7f3bf89b2
+	0x7ff7f3c1ed75
+	0x7ff7f3c98ec0
+	0x7ff7f3cb5072
+	0x7ff7f3c58e38
+	0x7ff7f3c59d23
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3e7d7b4
+	0x7ff7f3e7d966
+	0x7ff7f3e63477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:17:48,245 - ERROR - Failed to send to 254739285561 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d286
+	0x7ff7f3c57eb3
+	0x7ff7f3c916d2
+	0x7ff7f3c8b821
+	0x7ff7f3c8aab3
+	0x7ff7f3bd6295
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3bd50fa
+	0x7ff7f42a67c8
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:18:02,897 - ERROR - Failed to send to 254739285561 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d286
+	0x7ff7f3c57eb3
+	0x7ff7f3c916d2
+	0x7ff7f3c8b821
+	0x7ff7f3c8aab3
+	0x7ff7f3bd6295
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3bd50fa
+	0x7ff7f42a67c8
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:18:16,988 - ERROR - Failed to send to 254739285561 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d286
+	0x7ff7f3c57eb3
+	0x7ff7f3c916d2
+	0x7ff7f3c8b821
+	0x7ff7f3c8aab3
+	0x7ff7f3bd6295
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3bd50fa
+	0x7ff7f42a67c8
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:18:32,180 - ERROR - Failed to send to 254739285561 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d286
+	0x7ff7f3c57eb3
+	0x7ff7f3c916d2
+	0x7ff7f3c8b821
+	0x7ff7f3c8aab3
+	0x7ff7f3bd6295
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3bd50fa
+	0x7ff7f42a67c8
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:18:42,443 - ERROR - Failed to send to 254739285561 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7f3e74455
+	0x7ff7f3e744b0
+	0x7ff7f3c0d286
+	0x7ff7f3c57eb3
+	0x7ff7f3c916d2
+	0x7ff7f3c8b821
+	0x7ff7f3c8aab3
+	0x7ff7f3bd6295
+	0x7ff7f4143b60
+	0x7ff7f413e3e8
+	0x7ff7f415e75a
+	0x7ff7f3e90805
+	0x7ff7f3e997ac
+	0x7ff7f3bd50fa
+	0x7ff7f42a67c8
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:33:50,421 - ERROR - Failed to send to 254739285561 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff6413e82fe
+	0x7ff6413e860c
+	0x7ff641438b67
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:34:16,165 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:34:34,569 - INFO - Message sent to 254739285561
+2026-02-24 15:35:16,389 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:35:35,060 - INFO - Message sent to 254739285561
+2026-02-24 15:36:31,441 - INFO - Message sent to 254739285561
+2026-02-24 15:37:06,995 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:37:27,148 - INFO - Message sent to 254739285561
+2026-02-24 15:38:00,446 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:38:19,105 - INFO - Message sent to 254739285561
+2026-02-24 15:38:56,170 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:39:14,647 - INFO - Message sent to 254739285561
+2026-02-24 15:40:43,973 - INFO - Message sent to 254739285561
+2026-02-24 15:41:17,729 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413ea5c0
+	0x7ff6413db12f
+	0x7ff6414117ca
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:41:36,193 - INFO - Message sent to 254739285561
+2026-02-24 15:42:10,486 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:42:34,695 - INFO - Message sent to 254739285561
+2026-02-24 15:47:32,929 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:48:05,606 - ERROR - Failed to send to 254739285561 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff6413e82fe
+	0x7ff6413e860c
+	0x7ff641438b67
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:48:31,100 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413f056a
+	0x7ff6413ed971
+	0x7ff6413eade5
+	0x7ff6413e9c97
+	0x7ff6413db5c3
+	0x7ff6414117ca
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:49:02,980 - ERROR - Failed to send to 254739285561 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff6413e82fe
+	0x7ff6413e860c
+	0x7ff641438b67
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:49:19,755 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413ea5c0
+	0x7ff6413e9540
+	0x7ff6413db1c6
+	0x7ff6414117ca
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:49:51,839 - ERROR - Failed to send to 254739285561 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff6413e82fe
+	0x7ff6413e860c
+	0x7ff641438b67
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:50:14,632 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:50:46,475 - ERROR - Failed to send to 254739285561 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff6413e82fe
+	0x7ff6413e860c
+	0x7ff641438b67
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:51:05,936 - ERROR - Failed to send to 254739285561 - Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff6413789b2
+	0x7ff64139ed75
+	0x7ff641418ec0
+	0x7ff641435072
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:51:19,608 - ERROR - Failed to send to 254739285561 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d286
+	0x7ff6413d7eb3
+	0x7ff6414116d2
+	0x7ff64140b821
+	0x7ff64140aab3
+	0x7ff641356295
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6413550fa
+	0x7ff641a267c8
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:51:38,957 - ERROR - Failed to send to 254739285561 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d286
+	0x7ff6413d7eb3
+	0x7ff6414116d2
+	0x7ff64140b821
+	0x7ff64140aab3
+	0x7ff641356295
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6413550fa
+	0x7ff641a267c8
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:51:49,466 - ERROR - Failed to send to 254739285561 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d286
+	0x7ff6413d7eb3
+	0x7ff6414116d2
+	0x7ff64140b821
+	0x7ff64140aab3
+	0x7ff641356295
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6413550fa
+	0x7ff641a267c8
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:51:58,373 - ERROR - Failed to send to 254739285561 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d286
+	0x7ff6413d7eb3
+	0x7ff6414116d2
+	0x7ff64140b821
+	0x7ff64140aab3
+	0x7ff641356295
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6413550fa
+	0x7ff641a267c8
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 15:52:14,195 - ERROR - Failed to send to 254739285561 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d286
+	0x7ff6413d7eb3
+	0x7ff6414116d2
+	0x7ff64140b821
+	0x7ff64140aab3
+	0x7ff641356295
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6413550fa
+	0x7ff641a267c8
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 16:00:24,925 - INFO - Message sent to 254739285561
+2026-02-24 16:00:58,051 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 16:01:18,245 - INFO - Message sent to 254739285561
+2026-02-24 16:01:48,884 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413ec030
+	0x7ff6413e9773
+	0x7ff6413db1c6
+	0x7ff6414117ca
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 16:02:09,306 - INFO - Message sent to 254739285561
+2026-02-24 16:02:35,082 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 16:02:57,374 - INFO - Message sent to 254739285561
+2026-02-24 16:03:32,863 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413ea5c0
+	0x7ff6413db12f
+	0x7ff6414117ca
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 16:03:53,570 - INFO - Message sent to 254739285561
+2026-02-24 16:04:22,735 - WARNING - Dialog handling failed: Message: element not interactable
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d286
+	0x7ff6413e98a4
+	0x7ff6413db1c6
+	0x7ff6414117ca
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 16:04:43,448 - INFO - Message sent to 254739285561
+2026-02-24 16:05:17,439 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 16:05:37,754 - INFO - Message sent to 254739285561
+2026-02-24 16:06:12,255 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413e7a7e
+	0x7ff6413e860c
+	0x7ff6413db0ac
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 16:06:32,703 - INFO - Message sent to 254739285561
+2026-02-24 16:07:22,573 - INFO - Message sent to 254739285561
+2026-02-24 16:07:53,688 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6415f4455
+	0x7ff6415f44b0
+	0x7ff64138d49d
+	0x7ff641395411
+	0x7ff641398534
+	0x7ff6413985ff
+	0x7ff6413ea5c0
+	0x7ff6413db12f
+	0x7ff6414117ca
+	0x7ff6413daa46
+	0x7ff641435728
+	0x7ff6413d8e38
+	0x7ff6413d9d23
+	0x7ff6418c3b60
+	0x7ff6418be3e8
+	0x7ff6418de75a
+	0x7ff641610805
+	0x7ff6416197ac
+	0x7ff6415fd7b4
+	0x7ff6415fd966
+	0x7ff6415e3477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-24 16:08:14,367 - INFO - Message sent to 254739285561
+2026-02-25 14:06:17,006 - ERROR - Failed to send to 254706704145 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d5782fe
+	0x7ff73d57860c
+	0x7ff73d5c8b67
+	0x7ff73d5c5728
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:06:41,254 - ERROR - Failed to send to 254739285561 - Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d5089b2
+	0x7ff73d52ed75
+	0x7ff73d5a8ec0
+	0x7ff73d5c5072
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:07:02,237 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:07:06,289 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:07:10,331 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:07:14,373 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=64850): Max retries exceeded with url: /session/137a651ef782eee7fe8244de004c0724/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-25 14:07:29,094 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:07:33,187 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:07:37,266 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:07:41,372 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=64850): Max retries exceeded with url: /session/137a651ef782eee7fe8244de004c0724/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-25 14:08:00,121 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:08:04,222 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:08:08,323 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:08:12,443 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=64850): Max retries exceeded with url: /session/137a651ef782eee7fe8244de004c0724/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-25 14:08:35,115 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:08:39,194 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:08:43,306 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:08:47,408 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=64850): Max retries exceeded with url: /session/137a651ef782eee7fe8244de004c0724/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-25 14:09:04,173 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:09:08,232 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:09:12,300 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:09:16,379 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=64850): Max retries exceeded with url: /session/137a651ef782eee7fe8244de004c0724/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-25 14:09:36,600 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:09:40,701 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:09:44,745 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:09:48,784 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=64850): Max retries exceeded with url: /session/137a651ef782eee7fe8244de004c0724/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-25 14:10:11,726 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:10:15,811 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:10:19,909 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/137a651ef782eee7fe8244de004c0724/url
+2026-02-25 14:10:23,994 - ERROR - Failed to send to 254739285561 - HTTPConnectionPool(host='localhost', port=64850): Max retries exceeded with url: /session/137a651ef782eee7fe8244de004c0724/url (Caused by NewConnectionError("HTTPConnection(host='localhost', port=64850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-25 14:11:51,793 - ERROR - Failed to send to 254706704145 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d5782fe
+	0x7ff73d57860c
+	0x7ff73d5c8b67
+	0x7ff73d5c5728
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:12:54,601 - ERROR - Failed to send to 254739285561 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d5782fe
+	0x7ff73d57860c
+	0x7ff73d5c8b67
+	0x7ff73d5c5728
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:13:28,924 - WARNING - Dialog handling failed: Message: element not interactable: element has zero size
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d579c15
+	0x7ff73d56b5c3
+	0x7ff73d5a17ca
+	0x7ff73d56aa46
+	0x7ff73d5c5728
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:13:49,768 - INFO - Message sent to 254706704145
+2026-02-25 14:14:53,763 - INFO - Message sent to 254739285561
+2026-02-25 14:15:32,558 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d525411
+	0x7ff73d528534
+	0x7ff73d5285ff
+	0x7ff73d577a7e
+	0x7ff73d57860c
+	0x7ff73d56b0ac
+	0x7ff73d56aa46
+	0x7ff73d5c5728
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:15:52,803 - INFO - Message sent to 254739285561
+2026-02-25 14:16:21,007 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d525411
+	0x7ff73d528534
+	0x7ff73d5285ff
+	0x7ff73d57a5c0
+	0x7ff73d56b12f
+	0x7ff73d5a17ca
+	0x7ff73d56aa46
+	0x7ff73d5c5728
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:16:41,617 - INFO - Message sent to 254739285561
+2026-02-25 14:17:07,081 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d525411
+	0x7ff73d528534
+	0x7ff73d5285ff
+	0x7ff73d57a5c0
+	0x7ff73d56b12f
+	0x7ff73d5a17ca
+	0x7ff73d56aa46
+	0x7ff73d5c5728
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:17:26,880 - INFO - Message sent to 254739285561
+2026-02-25 14:18:08,414 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d525411
+	0x7ff73d528534
+	0x7ff73d5285ff
+	0x7ff73d57a5c0
+	0x7ff73d56b12f
+	0x7ff73d5a17ca
+	0x7ff73d56aa46
+	0x7ff73d5c5728
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:18:29,803 - INFO - Message sent to 254739285561
+2026-02-25 14:19:10,630 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d525411
+	0x7ff73d528534
+	0x7ff73d5285ff
+	0x7ff73d577a7e
+	0x7ff73d57860c
+	0x7ff73d56b0ac
+	0x7ff73d56aa46
+	0x7ff73d5c5728
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:19:30,864 - INFO - Message sent to 254739285561
+2026-02-25 14:19:59,198 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff73d784455
+	0x7ff73d7844b0
+	0x7ff73d51d49d
+	0x7ff73d525411
+	0x7ff73d528534
+	0x7ff73d5285ff
+	0x7ff73d57a5c0
+	0x7ff73d56b12f
+	0x7ff73d5a17ca
+	0x7ff73d56aa46
+	0x7ff73d5c5728
+	0x7ff73d568e38
+	0x7ff73d569d23
+	0x7ff73da53b60
+	0x7ff73da4e3e8
+	0x7ff73da6e75a
+	0x7ff73d7a0805
+	0x7ff73d7a97ac
+	0x7ff73d78d7b4
+	0x7ff73d78d966
+	0x7ff73d773477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:20:19,744 - INFO - Message sent to 254739285561
+2026-02-25 14:28:49,035 - INFO - Message sent to 254739285561
+2026-02-25 14:29:43,892 - INFO - Message sent to 254739285561
+2026-02-25 14:30:22,532 - WARNING - Dialog handling failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff728254455
+	0x7ff7282544b0
+	0x7ff727fed49d
+	0x7ff727ff5411
+	0x7ff727ff8534
+	0x7ff727ff85ff
+	0x7ff728047a7e
+	0x7ff72804860c
+	0x7ff72803b0ac
+	0x7ff72803aa46
+	0x7ff728095728
+	0x7ff728038e38
+	0x7ff728039d23
+	0x7ff728523b60
+	0x7ff72851e3e8
+	0x7ff72853e75a
+	0x7ff728270805
+	0x7ff7282797ac
+	0x7ff72825d7b4
+	0x7ff72825d966
+	0x7ff728243477
+	0x7ffcf8e07374
+	0x7ffcf949cc91
+
+2026-02-25 14:30:41,587 - INFO - Message sent to 254739285561
+2026-02-25 14:31:37,004 - INFO - Message sent to 254739285561
+2026-02-25 14:32:31,274 - INFO - Message sent to 254739285561
+2026-02-25 14:33:23,679 - INFO - Message sent to 254739285561
+2026-02-25 14:34:24,431 - INFO - Message sent to 254739285561
+2026-02-25 14:35:24,408 - INFO - Message sent to 254739285561
+2026-02-25 14:36:22,778 - INFO - Message sent to 254739285561
+2026-02-25 14:37:26,986 - INFO - Message sent to 254739285561
+2026-02-26 11:17:52,305 - INFO - Message sent to 254739285561
+2026-02-26 11:19:00,168 - INFO - Message sent to 254739285561
+2026-02-26 11:20:18,035 - INFO - Message sent to 254739285561
+2026-02-26 11:21:28,467 - INFO - Message sent to 254739285561
+2026-02-26 11:22:42,607 - INFO - Message sent to 254739285561
+2026-02-26 11:23:58,478 - INFO - Message sent to 254739285561
+2026-02-26 11:25:17,691 - INFO - Message sent to 254739285561
+2026-02-26 11:26:34,566 - INFO - Message sent to 254739285561
+2026-02-26 11:27:48,079 - INFO - Message sent to 254739285561
+2026-02-26 11:29:10,611 - INFO - Message sent to 254739285561

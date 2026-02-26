@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Promoter Salary Calculator</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      max-width: 700px; 
+      margin: 40px auto; 
+      padding: 20px; 
+      background: #f9f9f9; 
+    }
+    .form-group { margin-bottom: 25px; }
+    label { display: block; margin-bottom: 8px; font-weight: bold; }
+    input, button { 
+      width: 100%; 
+      padding: 12px; 
+      box-sizing: border-box; 
+      font-size: 16px; 
+    }
+    button { 
+      background: #4CAF50; 
+      color: white; 
+      border: none; 
+      cursor: pointer; 
+      border-radius: 4px; 
+    }
+    button:hover:not(:disabled) { background: #45a049; }
+    button:disabled { 
+      background: #cccccc; 
+      cursor: not-allowed; 
+    }
+    #downloadBtn { 
+      background: #2196F3; 
+      margin-top: 15px; 
+      display: none; 
+    }
+    #downloadBtn:hover:not(:disabled) { background: #1e88e5; }
+    #status { margin-top: 25px; color: #333; font-weight: bold; font-size: 1.1em; }
+    #error { color: red; margin-top: 15px; font-size: 1.1em; }
+  </style>
+</head>
+<body>
+
+  <h1>Promoter Salary Calculator</h1>
+
+  <form id="uploadForm">
+
+    <div class="form-group">
+      <label for="raw_details">Raw Details Excel file (required):</label>
+      <input type="file" id="raw_details" accept=".xlsx,.xls" required />
+    </div>
+
+    <div class="form-group">
+      <label for="promoter_master">Promoter Transport file (optional - transport mapping):</label>
+      <input type="file" id="promoter_master" accept=".xlsx,.xls,.csv" />
+    </div>
+
+    <!-- Column Mapping section is now hidden -->
+    <!-- The mapping is hardcoded in JavaScript below -->
+
+    <button type="submit" id="submitBtn">Upload & Calculate Salary</button>
+    <button type="button" id="downloadBtn">Download Salary File</button>
+
+  </form>
+
+  <div id="status"></div>
+  <div id="error"></div>
+
+  <script>
+    const form = document.getElementById('uploadForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const statusDiv = document.getElementById('status');
+    const errorDiv = document.getElementById('error');
+
+    let downloadUrl = null;
+
+    // Hardcoded column mapping (you can update it here if headers change)
+    const columnMapping = {
+      "customer": "Customer Name",
+      "promoter": "Salesman",
+      "work_hours": "Work Hours",
+      "delivered_amt": "Delivered Amt",
+      "route_coverage": "Route Coverage",
+      "date": "Date"
+    };
+
+    // Convert object to JSON string for the backend
+    const mappingJson = JSON.stringify(columnMapping);
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      statusDiv.textContent = 'Processing... Please wait.';
+      errorDiv.textContent = '';
+      submitBtn.disabled = true;
+      downloadBtn.style.display = 'none';
+
+      const formData = new FormData();
+
+      const rawFile = document.getElementById('raw_details').files[0];
+      if (!rawFile) {
+        errorDiv.textContent = 'Please select the Raw Details file.';
+        resetButtons();
+        return;
+      }
+      formData.append('raw_details', rawFile);
+
+      const masterFile = document.getElementById('promoter_master').files[0];
+      if (masterFile) {
+        formData.append('promoter_master', masterFile);
+      }
+
+      formData.append('column_mapping', mappingJson);
+
+      try {
+        const response = await fetch('http://localhost:8000/api/v1/process-salary', {
+          method: 'POST',
+          body: formData
+        });
+
+        if (!response.ok) {
+          const errorText = await response.text();
+          throw new Error(`Server error ${response.status}: ${errorText}`);
+        }
+
+        const blob = await response.blob();
+        downloadUrl = window.URL.createObjectURL(blob);
+
+        statusDiv.textContent = 'Calculation complete! Click "Download Salary File" below.';
+        downloadBtn.style.display = 'block';
+        errorDiv.textContent = '';
+
+      } catch (err) {
+        errorDiv.textContent = err.message;
+        statusDiv.textContent = '';
+        console.error(err);
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+
+    downloadBtn.addEventListener('click', () => {
+      if (!downloadUrl) return;
+
+      const a = document.createElement('a');
+      a.href = downloadUrl;
+      a.download = 'salary_calculation.xlsx';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+
+      setTimeout(() => {
+        window.URL.revokeObjectURL(downloadUrl);
+        downloadUrl = null;
+        downloadBtn.style.display = 'none';
+        statusDiv.textContent = 'File downloaded. Ready for next calculation.';
+      }, 1000);
+    });
+
+    function resetButtons() {
+      submitBtn.disabled = false;
+      downloadBtn.style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Promoter Salary Generator</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    .header {
+      background: #1e3a8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    .content {
+      padding: 30px;
+      text-align: center;
+    }
+    .upload-section {
+      background: #f8fafc;
+      border: 2px dashed #cbd5e1;
+      border-radius: 12px;
+      padding: 30px;
+      margin-bottom: 20px;
+    }
+    .upload-section:hover {
+      border-color: #3b82f6;
+      background: #eff6ff;
+    }
+    input[type="file"] {
+      display: none;
+    }
+    label {
+      cursor: pointer;
+      color: #3b82f6;
+      font-weight: bold;
+      display: block;
+      margin: 10px 0;
+    }
+    button {
+      background: #3b82f6;
+      color: white;
+      border: none;
+      padding: 14px 40px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    button:hover {
+      background: #2563eb;
+    }
+    button:disabled {
+      background: #9ca3af;
+      cursor: not-allowed;
+    }
+    #sendWhatsappBtn {
+      background: #25D366;
+    }
+    #sendWhatsappBtn:hover {
+      background: #128C7E;
+    }
+    .status {
+      margin-top: 30px;
+      font-size: 18px;
+      color: #047857;
+      font-weight: bold;
+    }
+    .error {
+      color: #dc2626;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Promoter Salary Calculator</h1>
+      <p>Upload files → Calculate salaries → Download Excel → Send WhatsApp (optional)</p>
+    </div>
+    <div class="content">
+      <form id="uploadForm">
+        <div class="upload-section">
+          <h3>Upload Raw Details Excel (required)</h3>
+          <input type="file" id="raw_details" accept=".xlsx,.xls" required />
+          <label for="raw_details">Drop file here or click to browse</label>
+        </div>
+        <div class="upload-section">
+          <h3>Promoter Master (optional - transport)</h3>
+          <input type="file" id="promoter_master" accept=".xlsx,.xls,.csv" />
+          <label for="promoter_master">Drop file here or click to browse</label>
+        </div>
+        <div class="upload-section">
+          <h3>Contact List (optional - for WhatsApp)</h3>
+          <input type="file" id="contact_file" accept=".xlsx,.xls,.csv" />
+          <label for="contact_file">Drop file here or click to browse (Name & Phone columns)</label>
+        </div>
+        <button type="submit" id="submitBtn">Calculate Salaries</button>
+      </form>
+      <div id="status" class="status hidden"></div>
+      <div id="error" class="error"></div>
+      <div id="downloadSection" class="hidden" style="margin-top:30px;">
+        <button id="downloadExcelBtn">Download Excel (Salary Details)</button>
+        <button id="sendWhatsappBtn" class="hidden">Send WhatsApp Messages</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('uploadForm');
+    const statusDiv = document.getElementById('status');
+    const errorDiv = document.getElementById('error');
+    const downloadSection = document.getElementById('downloadSection');
+    const downloadBtn = document.getElementById('downloadExcelBtn');
+    const whatsappBtn = document.getElementById('sendWhatsappBtn');
+    const submitBtn = document.getElementById('submitBtn');
+    let downloadUrl = null;
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      errorDiv.textContent = '';
+      statusDiv.textContent = '';
+      statusDiv.classList.add('hidden');
+      downloadSection.classList.add('hidden');
+      whatsappBtn.classList.add('hidden');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Processing...';
+
+      const formData = new FormData();
+      const rawFile = document.getElementById('raw_details').files[0];
+      if (!rawFile) {
+        errorDiv.textContent = 'Please select Raw Details file.';
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Calculate Salaries';
+        return;
+      }
+      formData.append('raw_details', rawFile);
+
+      const masterFile = document.getElementById('promoter_master').files[0];
+      if (masterFile) formData.append('promoter_master', masterFile);
+
+      const contactFile = document.getElementById('contact_file').files[0];
+      if (contactFile) formData.append('contact_file', contactFile);
+
+      const mapping = {
+        "customer": "Customer Name",
+        "promoter": "Salesman",
+        "work_hours": "Work Hours",
+        "delivered_amt": "Delivered Amt",
+        "route_coverage": "Route Coverage",
+        "date": "Date"
+      };
+      formData.append('column_mapping', JSON.stringify(mapping));
+
+      try {
+        const response = await fetch('http://10.2.42.127:8000/api/v1/process-salary', {
+          method: 'POST',
+          body: formData
+        });
+
+        if (!response.ok) {
+          const errorText = await response.text();
+          throw new Error(`Server error ${response.status}: ${errorText}`);
+        }
+
+        const data = await response.json();
+
+        statusDiv.textContent = data.message || 'Calculation complete!';
+        statusDiv.classList.remove('hidden');
+        downloadSection.classList.remove('hidden');
+
+        if (data.contacts_available) {
+          whatsappBtn.classList.remove('hidden');
+        }
+
+        downloadUrl = data.download_url;
+
+      } catch (err) {
+        errorDiv.textContent = err.message;
+        console.error(err);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Calculate Salaries';
+      }
+    });
+
+    downloadBtn.addEventListener('click', () => {
+      if (downloadUrl) {
+        window.location.href = 'http://10.2.42.127:8000' + downloadUrl;
+      } else {
+        alert('No file available. Process first.');
+      }
+    });
+
+    whatsappBtn.addEventListener('click', async () => {
+      whatsappBtn.disabled = true;
+      whatsappBtn.textContent = 'Sending...';
+
+      try {
+        const res = await fetch('http://10.2.42.127:8000/api/v1/send-whatsapp', { method: 'POST' });
+        const data = await res.json();
+
+        if (res.ok) {
+          let msg = data.message;
+          if (data.failed && data.failed.length > 0) {
+            msg += `\n\nFailed for: ${data.failed.join(', ')}`;
+          }
+          alert(msg);
+        } else {
+          alert('Error: ' + (data.detail || 'Unknown error'));
+        }
+      } catch (err) {
+        alert('Network error: ' + err.message);
+      } finally {
+        whatsappBtn.disabled = false;
+        whatsappBtn.textContent = 'Send WhatsApp Messages';
+      }
+    });
+  </script>
+</body>
+</html>

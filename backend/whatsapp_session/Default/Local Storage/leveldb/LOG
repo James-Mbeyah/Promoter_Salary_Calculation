@@ -1,0 +1,15 @@
+2026/02/26-11:15:37.670 5f50 Reusing MANIFEST C:\Users\Admin\OneDrive\Desktop\Promoter_Salary_Calculations\backend\whatsapp_session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/02/26-11:15:37.687 5f50 Recovering log #42
+2026/02/26-11:15:37.695 5f50 Reusing old log C:\Users\Admin\OneDrive\Desktop\Promoter_Salary_Calculations\backend\whatsapp_session\Default\Local Storage\leveldb/000042.log 
+2026/02/26-11:20:56.410 4b30 Level-0 table #46: started
+2026/02/26-11:20:56.419 4b30 Level-0 table #46: 15189 bytes OK
+2026/02/26-11:20:56.427 4b30 Delete type=0 #42
+2026/02/26-11:20:56.430 4b30 Compacting 4@0 + 1@1 files
+2026/02/26-11:20:56.453 4b30 Generated table #47@0: 111 keys, 9155 bytes
+2026/02/26-11:20:56.453 4b30 Compacted 4@0 + 1@1 files => 9155 bytes
+2026/02/26-11:20:56.462 4b30 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/02/26-11:20:56.464 4b30 Delete type=2 #36
+2026/02/26-11:20:56.464 4b30 Delete type=2 #38
+2026/02/26-11:20:56.464 4b30 Delete type=2 #40
+2026/02/26-11:20:56.464 4b30 Delete type=2 #43
+2026/02/26-11:20:56.464 4b30 Delete type=2 #46

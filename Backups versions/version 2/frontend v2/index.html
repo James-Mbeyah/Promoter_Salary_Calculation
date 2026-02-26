@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Promoter Salary Calculator</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    .header {
+      background: #1e3a8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    .content {
+      padding: 30px;
+      text-align: center;
+    }
+    .upload-section {
+      background: #f8fafc;
+      border: 2px dashed #cbd5e1;
+      border-radius: 12px;
+      padding: 40px;
+      margin-bottom: 30px;
+    }
+    .upload-section:hover {
+      border-color: #3b82f6;
+      background: #eff6ff;
+    }
+    input[type="file"] {
+      display: none;
+    }
+    label {
+      cursor: pointer;
+      color: #3b82f6;
+      font-weight: bold;
+      display: block;
+      margin: 10px 0;
+    }
+    button {
+      background: #3b82f6;
+      color: white;
+      border: none;
+      padding: 14px 40px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background: #2563eb;
+    }
+    button:disabled {
+      background: #9ca3af;
+      cursor: not-allowed;
+    }
+    .status {
+      margin-top: 30px;
+      font-size: 18px;
+      color: #047857;
+      font-weight: bold;
+    }
+    .error {
+      color: #dc2626;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h1>Promoter Salary Calculator</h1>
+      <p>Upload files → Calculate salaries → Download Excel</p>
+    </div>
+
+    <div class="content">
+      <form id="uploadForm">
+        <div class="upload-section">
+          <h3>Upload Raw Details Excel (required)</h3>
+          <input type="file" id="raw_details" accept=".xlsx,.xls" required />
+          <label for="raw_details">Drop file here or click to browse</label>
+        </div>
+
+        <div class="upload-section">
+          <h3>Promoter Master (optional - transport)</h3>
+          <input type="file" id="promoter_master" accept=".xlsx,.xls,.csv" />
+          <label for="promoter_master">Drop file here or click to browse</label>
+        </div>
+
+        <button type="submit" id="submitBtn">Calculate Salaries</button>
+      </form>
+
+      <div id="status" class="status hidden"></div>
+      <div id="error" class="error"></div>
+
+      <div id="downloadSection" class="hidden" style="margin-top:30px;">
+        <button id="downloadExcelBtn">Download Excel (Salary Details)</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('uploadForm');
+    const statusDiv = document.getElementById('status');
+    const errorDiv = document.getElementById('error');
+    const downloadSection = document.getElementById('downloadSection');
+    const downloadExcelBtn = document.getElementById('downloadExcelBtn');
+    const submitBtn = document.getElementById('submitBtn');
+
+    let excelUrl = null;
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      errorDiv.textContent = '';
+      statusDiv.textContent = '';
+      statusDiv.classList.add('hidden');
+      downloadSection.classList.add('hidden');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Processing...';
+
+      const formData = new FormData();
+      const rawFile = document.getElementById('raw_details').files[0];
+      if (!rawFile) {
+        errorDiv.textContent = 'Please select Raw Details file.';
+        resetUI();
+        return;
+      }
+      formData.append('raw_details', rawFile);
+
+      const masterFile = document.getElementById('promoter_master').files[0];
+      if (masterFile) formData.append('promoter_master', masterFile);
+
+      const mapping = {
+        "customer": "Customer Name",
+        "promoter": "Salesman",
+        "work_hours": "Work Hours",
+        "delivered_amt": "Delivered Amt",
+        "route_coverage": "Route Coverage",
+        "date": "Date"
+      };
+      formData.append('column_mapping', JSON.stringify(mapping));
+
+      try {
+        const response = await fetch('http://localhost:8000/api/v1/process-salary', {
+          method: 'POST',
+          body: formData
+        });
+
+        if (!response.ok) {
+          const errorText = await response.text();
+          throw new Error(`Server error ${response.status}: ${errorText}`);
+        }
+
+        const blob = await response.blob();
+        excelUrl = URL.createObjectURL(blob);
+
+        statusDiv.textContent = 'Calculation complete! Click the button below to download the Excel file.';
+        statusDiv.classList.remove('hidden');
+        downloadSection.classList.remove('hidden');
+
+      } catch (err) {
+        errorDiv.textContent = err.message;
+        console.error(err);
+      } finally {
+        resetUI();
+      }
+    });
+
+    downloadExcelBtn.addEventListener('click', () => {
+      if (!excelUrl) return;
+
+      const a = document.createElement('a');
+      a.href = excelUrl;
+      a.download = 'salary_calculation.xlsx';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      // Optional: keep URL for multiple clicks
+      // URL.revokeObjectURL(excelUrl);
+    });
+
+    function resetUI() {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Calculate Salaries';
+    }
+  </script>
+</body>
+</html>
